@@ -70,11 +70,12 @@
   .barre { display: flex; align-items: center; justify-content: space-between; padding-block: 1.25rem; }
   .marque { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; font-size: 1.5rem; }
   .marque svg { width: 2.4rem; height: 2.4rem; border-radius: .7rem; }
-  .barre .lien-installer {
+  .liens-barre { display: flex; align-items: center; gap: .6rem; }
+  .barre .lien-barre {
     font-weight: 700; text-decoration: none; padding: .55rem 1.1rem; border-radius: 999px;
-    border: 2px solid var(--encre); transition: background .25s, color .25s;
+    border: 2px solid var(--encre); transition: background .25s, color .25s; white-space: nowrap;
   }
-  .barre .lien-installer:hover { background: var(--encre); color: var(--safran); }
+  .barre .lien-barre:hover { background: var(--encre); color: var(--safran); }
 
   .scene {
     display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem 4rem; align-items: center;
@@ -330,7 +331,10 @@
       <svg viewBox="0 0 108 108" aria-hidden="true"><rect width="108" height="108" fill="#FFF7EE"/><use href="#assiette" x="9" y="9" width="90" height="90"/></svg>
       Mijote
     </a>
-    <a class="lien-installer" href="https://play.google.com/store/apps/details?id=fr.vdeapps.mijote.app">Installer</a>
+    <div class="liens-barre">
+      <a class="lien-barre lien-inscrire" href="mailto:vdeapps@gmail.com?subject=Inscription%20%C3%A0%20Mijote&amp;body=Bonjour%2C%0A%0AJe%20souhaite%20m%E2%80%99inscrire%20pour%20essayer%20Mijote.%0A%0AMon%20adresse%20Gmail%20(celle%20de%20mon%20compte%20Google%20Play)%20%3A%20%0A%0AMerci%20!">S'inscrire</a>
+      <a class="lien-barre lien-installer" href="https://play.google.com/store/apps/details?id=fr.vdeapps.mijote.app">Installer</a>
+    </div>
   </div>
 
   <div class="large scene">
